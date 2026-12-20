@@ -1,0 +1,807 @@
+{
+  "title": "PSY 301 Final Exam Practice Quiz (50 Questions)",
+  "description": "50 short multiple-choice questions covering Weeks 7-12 lecture topics (42 questions) and the 8 final-period readings (8 questions).",
+  "totalQuestions": 50,
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Week 7: Experimental Designs",
+      "question": "What is the primary advantage of a within-subjects design over a between-subjects design?",
+      "options": [
+        "It completely eliminates order effects",
+        "It controls for stable individual differences across conditions",
+        "It requires more participants per condition",
+        "It never requires counterbalancing"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Because each participant serves as their own control, stable individual differences (e.g., IQ, personality) are held constant across all conditions.",
+        "incorrect": "Incorrect. Within-subjects designs automatically control for stable individual differences because the same people are tested in all conditions, though they are vulnerable to order effects."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "Week 7: Experimental Designs",
+      "question": "When participants perform better in later conditions simply because they became more familiar with the task, this is called a:",
+      "options": [
+        "Fatigue effect",
+        "Practice effect",
+        "Sensitization effect",
+        "Attrition effect"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! A practice effect occurs when performance improves over repeated trials due to task familiarity or learning.",
+        "incorrect": "Incorrect. Improvement in later conditions due to experience with the task is specifically a practice effect."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "Week 7: Experimental Designs",
+      "question": "Which technique uses only k orders for k conditions (e.g., 4 orders for 4 conditions) so each condition appears once in every ordinal position?",
+      "options": [
+        "Complete counterbalancing",
+        "Latin square design",
+        "Random assignment",
+        "Simultaneous presentation"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! A Latin square design (partial counterbalancing) uses k orders for k conditions, avoiding the k! explosion of complete counterbalancing.",
+        "incorrect": "Incorrect. Complete counterbalancing requires k! orders (e.g., 24 for 4 conditions), whereas a Latin square uses only k orders."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "Week 7: Experimental Designs",
+      "question": "When an experiment tests a treatment that produces a permanent or long-term change (e.g., psychotherapy), which design should be used?",
+      "options": [
+        "Within-subjects design",
+        "Between-subjects design",
+        "Complete counterbalancing",
+        "ABA reversal design"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Irreversible treatments cannot be undone for a second condition, making a between-subjects design necessary.",
+        "incorrect": "Incorrect. When a treatment causes permanent change, participants cannot return to an untreated baseline, so a between-subjects design is required."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "Week 7: Experimental Designs",
+      "question": "In a within-subjects design, participants guessing the study's hypothesis after experiencing all levels of the IV is known as:",
+      "options": [
+        "Sensitization effect",
+        "Fatigue effect",
+        "Maturation",
+        "Regression to the mean"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Sensitization (hypothesis guessing) happens when experiencing all conditions reveals the study's purpose to participants.",
+        "incorrect": "Incorrect. Experiencing multiple conditions can tip off participants to the hypothesis—this is the sensitization effect."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "Week 8-1: Quasi-Experimental Designs",
+      "question": "What is the defining difference between a true experiment and a quasi-experiment?",
+      "options": [
+        "Quasi-experiments do not manipulate an independent variable",
+        "Quasi-experiments lack random assignment to conditions",
+        "Quasi-experiments never include a control group",
+        "Quasi-experiments only use qualitative data"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Quasi-experiments manipulate an IV (or introduce a treatment) but lack random assignment to groups.",
+        "incorrect": "Incorrect. Quasi-experiments still involve an intervention/IV and can include control groups, but they lack random assignment."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "Week 8-1: Quasi-Experimental Designs",
+      "question": "In a one-group pretest-posttest design, if participants' extreme scores naturally move closer to the average at posttest, this threat is:",
+      "options": [
+        "Instrumentation",
+        "History effect",
+        "Regression to the mean",
+        "Testing effect"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! Regression to the mean occurs when individuals selected for extreme pretest scores naturally score closer to average on retesting.",
+        "incorrect": "Incorrect. Extreme scores moving toward the average upon retesting is regression to the mean."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "Week 8-1: Quasi-Experimental Designs",
+      "question": "Which quasi-experimental design records multiple measurements before and after a treatment (e.g., evaluating a new seat-belt law over several years)?",
+      "options": [
+        "One-group posttest-only design",
+        "Interrupted time-series design",
+        "Cross-sectional design",
+        "Solomon four-group design"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! An interrupted time-series design tracks multiple observations before and after a treatment to separate treatment effects from ongoing trends.",
+        "incorrect": "Incorrect. Tracking repeated measurements before and after an intervention is an interrupted time-series design."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "Week 8-1: Quasi-Experimental Designs",
+      "question": "A design where one naturally occurring group receives treatment first while a second group serves as control, and then the second group receives treatment later, is called:",
+      "options": [
+        "Switching replication design",
+        "One-group posttest-only design",
+        "ABA reversal design",
+        "Propensity score matching"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! In a switching replication design, the control group later receives the treatment, testing whether the effect replicates.",
+        "incorrect": "Incorrect. Staggering treatment across two nonequivalent groups so the control group later receives it is a switching replication design."
+      }
+    },
+    {
+      "id": 10,
+      "topic": "Week 8-1: Quasi-Experimental Designs",
+      "question": "Natural improvement in clinical symptoms over time without any treatment (e.g., Eysenck's critique of psychotherapy) is called:",
+      "options": [
+        "Spontaneous remission",
+        "Instrumentation",
+        "Selection bias",
+        "Demand characteristics"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Spontaneous remission refers to natural recovery over time without formal intervention.",
+        "incorrect": "Incorrect. Natural recovery over time in the absence of treatment is called spontaneous remission."
+      }
+    },
+    {
+      "id": 11,
+      "topic": "Week 8-2: Single-Case Designs",
+      "question": "In single-case research, waiting until a participant's behavior stabilizes before changing phases is known as the:",
+      "options": [
+        "Random assignment strategy",
+        "Steady state strategy",
+        "Counterbalancing rule",
+        "Switching replication"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Sidman's steady state strategy waits for consistent responding before introducing or removing a treatment.",
+        "incorrect": "Incorrect. Waiting for behavior to stabilize before switching phases is the steady state strategy."
+      }
+    },
+    {
+      "id": 12,
+      "topic": "Week 8-2: Single-Case Designs",
+      "question": "Why is an ABAB design preferred over an ABA design in applied clinical settings?",
+      "options": [
+        "It eliminates the need for a baseline phase",
+        "It ends with the beneficial treatment in place and provides a second test of the effect",
+        "It uses random assignment across 100 participants",
+        "It only requires one observation per phase"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Reintroducing B leaves the client with the helpful treatment while replicating the behavioral change.",
+        "incorrect": "Incorrect. Extending ABA to ABAB replicates the treatment effect and ensures the participant finishes on the beneficial treatment phase."
+      }
+    },
+    {
+      "id": 13,
+      "topic": "Week 8-2: Single-Case Designs",
+      "question": "When withdrawing a treatment is unethical or impossible (e.g., a skill once learned cannot be unlearned), which single-case design is best?",
+      "options": [
+        "ABA reversal design",
+        "Multiple-baseline design",
+        "One-group posttest-only design",
+        "Cross-sectional design"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Multiple-baseline designs stagger treatment across behaviors, participants, or settings without requiring treatment withdrawal.",
+        "incorrect": "Incorrect. A multiple-baseline design avoids withdrawing treatment by staggering its introduction across behaviors, people, or settings."
+      }
+    },
+    {
+      "id": 14,
+      "topic": "Week 8-2: Single-Case Designs",
+      "question": "In a changing-criterion design, how is experimental control demonstrated?",
+      "options": [
+        "Behavior matches progressively shifting target levels across subphases",
+        "Behavior is compared to an untreated control group",
+        "The treatment is completely removed after Phase B",
+        "Two treatments are alternated rapidly every session"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! A changing-criterion design demonstrates control when behavior shifts step-by-step to meet each new performance criterion.",
+        "incorrect": "Incorrect. In a changing-criterion design, the target level is gradually raised or lowered, and behavior tracks each new criterion."
+      }
+    },
+    {
+      "id": 15,
+      "topic": "Week 8-2: Single-Case Designs",
+      "question": "When evaluating single-case graphs via visual inspection, 'latency' refers to:",
+      "options": [
+        "The average score in each phase",
+        "The slope or direction of data points",
+        "How quickly behavior changes after a phase transition",
+        "The total number of participants"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! Latency is how soon the behavior shifts after a phase change; level is the average magnitude, and trend is the slope.",
+        "incorrect": "Incorrect. Level is average magnitude and trend is slope; latency refers to how quickly behavior changes after a phase shift."
+      }
+    },
+    {
+      "id": 16,
+      "topic": "Week 9: Survey Research",
+      "question": "Which survey question flaw asks about two separate issues in a single item (e.g., 'Do you like the lectures and the textbook?')?",
+      "options": [
+        "Loaded question",
+        "Double-barreled question",
+        "Open-ended question",
+        "Reverse-coded item"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! A double-barreled question combines two topics into one question, making a single answer ambiguous.",
+        "incorrect": "Incorrect. Asking about two distinct things in one item is a double-barreled question."
+      }
+    },
+    {
+      "id": 17,
+      "topic": "Week 9: Survey Research",
+      "question": "In the BRUSO model for writing survey items, what does the 'U' stand for?",
+      "options": [
+        "Universal",
+        "Unambiguous",
+        "Unbiased",
+        "Uniform"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! BRUSO stands for Brief, Relevant, Unambiguous, Specific, and Objective.",
+        "incorrect": "Incorrect. In the BRUSO model, U stands for Unambiguous (Brief, Relevant, Unambiguous, Specific, Objective)."
+      }
+    },
+    {
+      "id": 18,
+      "topic": "Week 9: Survey Research",
+      "question": "To counteract 'yea-saying' (acquiescence bias) on a Likert scale, researchers commonly include:",
+      "options": [
+        "Loaded questions",
+        "Reverse-coded (negatively phrased) items",
+        "Double-barreled items",
+        "Only open-ended items"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Reverse-coded items force respondents to read carefully rather than agreeing with every item automatically.",
+        "incorrect": "Incorrect. Reverse-coded items are used to detect and reduce acquiescence ('yea-saying') response sets."
+      }
+    },
+    {
+      "id": 19,
+      "topic": "Week 9: Survey Research",
+      "question": "When people who choose not to complete a survey differ systematically from those who do (e.g., abstainers ignoring an alcohol survey), this causes:",
+      "options": [
+        "Coverage error",
+        "Non-response bias",
+        "Measurement error",
+        "Order effect"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Non-response bias occurs when non-responders differ systematically from responders on the variable of interest.",
+        "incorrect": "Incorrect. Systematic differences between people who respond and those who do not represent non-response bias."
+      }
+    },
+    {
+      "id": 20,
+      "topic": "Week 9: Survey Research",
+      "question": "When a participant distorts their survey answers to look socially favorable rather than being honest, this is:",
+      "options": [
+        "Social desirability bias",
+        "Sampling error",
+        "Coverage error",
+        "Attrition"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Social desirability bias occurs when respondents answer in ways that present themselves positively.",
+        "incorrect": "Incorrect. Answering to appear favorable to others is social desirability bias."
+      }
+    },
+    {
+      "id": 21,
+      "topic": "Week 10-1: Correlational Research",
+      "question": "If X and Y are correlated, why can't we conclude that X causes Y even if we rule out reverse causation?",
+      "options": [
+        "Because of the third-variable problem",
+        "Because Pearson's r cannot be negative",
+        "Because correlational studies use random assignment",
+        "Because of restricted range"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! An unmeasured third variable (confound) could be causing both X and Y, creating a spurious correlation.",
+        "incorrect": "Incorrect. Even if reverse causation (directionality) is ruled out, an unmeasured third variable may explain both X and Y."
+      }
+    },
+    {
+      "id": 22,
+      "topic": "Week 10-1: Correlational Research",
+      "question": "A study compares existing college faculty vs. factory workers on Need for Cognition without manipulating occupation. What type of research is this?",
+      "options": [
+        "True experiment",
+        "Correlational (non-experimental) research",
+        "Single-case reversal design",
+        "Within-subjects experiment"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Comparing pre-existing groups without manipulation is correlational/non-experimental research.",
+        "incorrect": "Incorrect. Because occupation is measured rather than manipulated, comparing pre-existing groups is correlational research."
+      }
+    },
+    {
+      "id": 23,
+      "topic": "Week 10-1: Correlational Research",
+      "question": "Why might Pearson's r underestimate the relationship between SAT scores and college GPA among admitted Ivy League students?",
+      "options": [
+        "Directionality problem",
+        "Restricted range",
+        "Acquiescence bias",
+        "Cohort effect"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Admitted students all have similarly high SAT scores, creating a restricted range that attenuates the correlation.",
+        "incorrect": "Incorrect. Limiting variability to only high scores creates a restricted range, which weakens the observed correlation."
+      }
+    },
+    {
+      "id": 24,
+      "topic": "Week 10-1: Correlational Research",
+      "question": "Which statistical technique measures the relationship between two variables while holding a potential third variable constant?",
+      "options": [
+        "Partial correlation",
+        "Counterbalancing",
+        "Visual inspection",
+        "Chi-square test"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Partial correlation statistically controls for a third variable to isolate the direct association between two variables.",
+        "incorrect": "Incorrect. Partial correlation (or multiple regression) statistically holds third variables constant."
+      }
+    },
+    {
+      "id": 25,
+      "topic": "Week 10-2: Time-Based Designs",
+      "question": "What is the major confound in a cross-sectional developmental study comparing 20-year-olds and 60-year-olds at one point in time?",
+      "options": [
+        "Attrition",
+        "Cohort effects",
+        "Practice effects",
+        "Carryover effects"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Cross-sectional designs confound age differences with cohort (generational) differences.",
+        "incorrect": "Incorrect. Different age groups grew up in different historical eras, creating cohort effects."
+      }
+    },
+    {
+      "id": 26,
+      "topic": "Week 10-2: Time-Based Designs",
+      "question": "Which design follows the same cohort of participants repeatedly over many years?",
+      "options": [
+        "Cross-sectional design",
+        "Longitudinal design",
+        "One-group posttest-only design",
+        "Between-subjects design"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Longitudinal designs track the same individuals over an extended period.",
+        "incorrect": "Incorrect. Tracking the same group of people over time defines a longitudinal design."
+      }
+    },
+    {
+      "id": 27,
+      "topic": "Week 10-2: Time-Based Designs",
+      "question": "When participants drop out of a multi-year longitudinal study, the resulting threat to validity is called:",
+      "options": [
+        "Cohort effect",
+        "Attrition (mortality)",
+        "Latency",
+        "Patchwriting"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Participant dropout over time in longitudinal studies is called attrition.",
+        "incorrect": "Incorrect. Selective dropout of participants over time is known as attrition."
+      }
+    },
+    {
+      "id": 28,
+      "topic": "Week 10-2: Time-Based Designs",
+      "question": "Which design combines cross-sectional and longitudinal approaches by following multiple age cohorts over time?",
+      "options": [
+        "Sequential (cross-sequential) design",
+        "ABAB design",
+        "Interrupted time-series design",
+        "Latin square design"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! A sequential design tracks multiple cohorts over time, separating true aging effects from cohort effects.",
+        "incorrect": "Incorrect. Following multiple cohorts longitudinally is a sequential (cross-sequential) design."
+      }
+    },
+    {
+      "id": 29,
+      "topic": "Week 10-3: Quality of Evidence",
+      "question": "At the very top of the traditional evidence-based medicine/psychology pyramid sits:",
+      "options": [
+        "Case reports",
+        "Cross-sectional surveys",
+        "Systematic reviews and meta-analyses",
+        "Expert opinion"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! Systematic reviews and meta-analyses synthesize all available high-quality evidence and sit at the top of the pyramid.",
+        "incorrect": "Incorrect. Systematic reviews and meta-analyses sit at the top of the evidence pyramid."
+      }
+    },
+    {
+      "id": 30,
+      "topic": "Week 10-3: Quality of Evidence",
+      "question": "Which reporting guideline provides a standardized checklist and flow diagram for conducting and reporting systematic reviews?",
+      "options": [
+        "BRUSO",
+        "PRISMA",
+        "APA 7th",
+        "ROBINS-I"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) standardizes systematic review reporting.",
+        "incorrect": "Incorrect. PRISMA is the standard reporting guideline and flow diagram for systematic reviews."
+      }
+    },
+    {
+      "id": 31,
+      "topic": "Week 10-3: Quality of Evidence",
+      "question": "Which tool is specifically designed to assess risk of bias in non-randomized (observational/quasi-experimental) intervention studies?",
+      "options": [
+        "ROBINS-I",
+        "Jadad Scale",
+        "QUADAS-C",
+        "Cochrane RoB 2"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! ROBINS-I stands for Risk Of Bias In Non-randomized Studies of Interventions.",
+        "incorrect": "Incorrect. Jadad and Cochrane RoB target RCTs, whereas ROBINS-I is built for non-randomized studies of interventions."
+      }
+    },
+    {
+      "id": 32,
+      "topic": "Week 10-3: Quality of Evidence",
+      "question": "What is the key difference between a systematic review and a meta-analysis?",
+      "options": [
+        "A systematic review never uses search criteria",
+        "A meta-analysis statistically pools quantitative results across studies",
+        "A meta-analysis only reviews qualitative interviews",
+        "A systematic review includes only one study"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! A systematic review synthesizes studies systematically, while a meta-analysis mathematically combines their effect sizes.",
+        "incorrect": "Incorrect. A meta-analysis goes a step further by quantitatively pooling numerical results across studies."
+      }
+    },
+    {
+      "id": 33,
+      "topic": "Week 11: Qualitative Research",
+      "question": "Which qualitative approach aims to build a theory directly from empirical data rather than testing a pre-existing theory?",
+      "options": [
+        "Phenomenology",
+        "Grounded theory",
+        "Ethnography",
+        "Experimental design"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Grounded theory inductively generates theory grounded in systematically collected data.",
+        "incorrect": "Incorrect. Building theory bottom-up from data is the hallmark of grounded theory."
+      }
+    },
+    {
+      "id": 34,
+      "topic": "Week 11: Qualitative Research",
+      "question": "In Patton's 12 characteristics of qualitative research, studying real-world situations as they unfold naturally without manipulation is:",
+      "options": [
+        "Naturalistic inquiry",
+        "Emergent design flexibility",
+        "Empathic neutrality",
+        "Deductive analysis"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Naturalistic inquiry studies real-world settings without artificial manipulation.",
+        "incorrect": "Incorrect. Observing real-world phenomena without manipulation is naturalistic inquiry."
+      }
+    },
+    {
+      "id": 35,
+      "topic": "Week 11: Qualitative Research",
+      "question": "In qualitative research, what is the counterpart to quantitative 'internal validity' (truth value of findings)?",
+      "options": [
+        "Transferability",
+        "Credibility",
+        "Dependability",
+        "Confirmability"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Credibility parallels internal validity, whereas transferability parallels external validity.",
+        "incorrect": "Incorrect. In Lincoln & Guba's trustworthiness framework, credibility corresponds to internal validity."
+      }
+    },
+    {
+      "id": 36,
+      "topic": "Week 11: Qualitative Research",
+      "question": "In Braun & Clarke's Reflective Thematic Analysis, what is the first step?",
+      "options": [
+        "Generating initial codes",
+        "Familiarizing yourself with the data",
+        "Producing the report",
+        "Defining and naming themes"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Step 1 is data familiarization (reading/re-reading transcripts and noting initial ideas).",
+        "incorrect": "Incorrect. Thematic analysis begins with familiarizing yourself with the data before coding."
+      }
+    },
+    {
+      "id": 37,
+      "topic": "Week 11: Qualitative Research",
+      "question": "Which qualitative approach focuses on understanding the shared culture, norms, and practices of a group through immersion?",
+      "options": [
+        "Ethnography",
+        "Phenomenology",
+        "Single-case ABA",
+        "Meta-analysis"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Ethnography immerses the researcher in a group's natural setting to understand its culture.",
+        "incorrect": "Incorrect. Studying a group's shared culture through immersion is ethnography."
+      }
+    },
+    {
+      "id": 38,
+      "topic": "Week 12-1: Scientific Writing & APA",
+      "question": "Reusing exact sentences from your own previously published article without citing yourself is called:",
+      "options": [
+        "Patchwriting",
+        "Self-plagiarism",
+        "HARKing",
+        "Peer review"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Reusing your own prior text as if it were new without citation is self-plagiarism.",
+        "incorrect": "Incorrect. Copying your own previously published wording without attribution is self-plagiarism."
+      }
+    },
+    {
+      "id": 39,
+      "topic": "Week 12-1: Scientific Writing & APA",
+      "question": "Swapping a few synonyms or deleting minor words from a source while keeping its sentence structure is:",
+      "options": [
+        "Proper paraphrasing",
+        "Patchwriting",
+        "Operationalization",
+        "Triangulation"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Patchwriting is superficial rewording that still counts as plagiarism; true paraphrasing reframes the idea in your own voice.",
+        "incorrect": "Incorrect. Keeping the source's structure while swapping a few words is patchwriting, a form of plagiarism."
+      }
+    },
+    {
+      "id": 40,
+      "topic": "Week 12-1: Scientific Writing & APA",
+      "question": "Which phrasing follows APA 7th edition unbiased, person-first language guidelines?",
+      "options": [
+        "The depressives vs. normal people",
+        "Schizophrenics",
+        "Individuals diagnosed with depression vs. those without depression",
+        "Stroke victims"
+      ],
+      "correctIndex": 2,
+      "feedback": {
+        "correct": "Correct! APA style puts the person first and avoids equating people with their condition or contrasting them with 'normal.'",
+        "incorrect": "Incorrect. APA guidelines recommend person-first language (e.g., 'individuals diagnosed with depression') and avoiding 'normal' as a contrast."
+      }
+    },
+    {
+      "id": 41,
+      "topic": "Week 12-1: Scientific Writing & APA",
+      "question": "Presenting an exploratory post-hoc finding in a paper as if it had been hypothesized before data collection is:",
+      "options": [
+        "p-hacking",
+        "HARKing",
+        "Open access",
+        "Replication"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! HARKing stands for Hypothesizing After the Results are Known.",
+        "incorrect": "Incorrect. Presenting post-hoc results as a priori predictions is HARKing (Hypothesizing After the Results are Known)."
+      }
+    },
+    {
+      "id": 42,
+      "topic": "Week 12-2: Publishing & Dissemination",
+      "question": "Before submitting a manuscript to a journal, what should an author check first to ensure fit?",
+      "options": [
+        "The journal's Aims and Scope",
+        "Only the font size of the journal",
+        "Whether the journal uses APA 1st edition",
+        "The number of ads in the journal"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Checking the journal's Aims and Scope ensures your study matches the journal's topic and methodological focus.",
+        "incorrect": "Incorrect. Reviewing the journal's Aims and Scope is the essential first step to confirm fit."
+      }
+    },
+    {
+      "id": 43,
+      "topic": "Reading: Single-Subject ABA Design (Video Modeling)",
+      "question": "In the single-subject ABA study on children with ASD in Punjab, what intervention was used to improve social skills?",
+      "options": [
+        "Pharmacotherapy",
+        "Video modeling",
+        "Group lecture therapy",
+        "Psychoanalysis"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! The study used video modeling across pre-test, intervention, and post-test phases to teach greeting and eye-contact skills.",
+        "incorrect": "Incorrect. That ABA single-subject study tested video modeling to teach social skills to 3 children with ASD."
+      }
+    },
+    {
+      "id": 44,
+      "topic": "Reading: Systematic Review on AI (Li et al., 2023)",
+      "question": "In Li et al.'s (2023) meta-analysis of AI conversational agents, CAs significantly reduced depression and distress, but showed NO significant effect on:",
+      "options": [
+        "Overall psychological well-being",
+        "Anxiety symptoms",
+        "User engagement",
+        "Mobile app downloads"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! AI conversational agents significantly reduced depression and distress, but showed no significant improvement in overall psychological well-being.",
+        "incorrect": "Incorrect. Li et al. (2023) found significant reductions in depression and distress, but no significant effect on overall psychological well-being."
+      }
+    },
+    {
+      "id": 45,
+      "topic": "Reading: Grounded Theory Study (Van Vliet, 2008)",
+      "question": "In Van Vliet's (2008) grounded theory study on shame and resilience, what was identified as the core category for recovery?",
+      "options": [
+        "Rebuilding of the self",
+        "Spontaneous remission",
+        "Social isolation",
+        "Externalizing blame"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! Van Vliet conceptualized shame as an 'assault on the self' and recovery as 'rebuilding of the self' via five processes.",
+        "incorrect": "Incorrect. The core recovery category in Van Vliet (2008) was 'rebuilding of the self.'"
+      }
+    },
+    {
+      "id": 46,
+      "topic": "Reading: Qualitative Research Article (Barker et al., 2026)",
+      "question": "In the qualitative study on young people's entry into gangs, what overarching theme explained their pathways into gang involvement?",
+      "options": [
+        "Systemic exclusion",
+        "High academic achievement",
+        "Genetic predisposition",
+        "Random assignment"
+      ],
+      "correctIndex": 0,
+      "feedback": {
+        "correct": "Correct! The central theme was exclusion (family adversity, school exclusion, mental health gaps, race/class), triangulated with professional interviews.",
+        "incorrect": "Incorrect. Barker et al. (2026) identified systemic exclusion as the overarching theme driving gang entry."
+      }
+    },
+    {
+      "id": 47,
+      "topic": "Reading: CASP Qualitative Checklist (2024)",
+      "question": "According to the CASP Qualitative Checklist, if a study does not clearly report a methodological detail, how should the reviewer rate that item?",
+      "options": [
+        "Mark 'Yes' by assuming best practice",
+        "Mark 'Can't tell'",
+        "Skip the entire checklist",
+        "Automatically mark 'No'"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! CASP instructs reviewers never to make assumptions—unclear items should be marked 'Can't tell.'",
+        "incorrect": "Incorrect. When details are missing or unclear, CASP requires marking 'Can't tell' rather than guessing."
+      }
+    },
+    {
+      "id": 48,
+      "topic": "Reading: Country Name in Titles (Abramo et al., 2016)",
+      "question": "What did Abramo et al. (2016) find when scientific papers included a country's name (e.g., 'Italy') in their title, abstract, or keywords?",
+      "options": [
+        "They received significantly higher citation impact",
+        "They received lower citation impact and fewer top-journal placements",
+        "They were published twice as fast",
+        "There was no difference in any field"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Papers naming a country in titles/abstracts/keywords systematically received lower citation impact across almost all fields.",
+        "incorrect": "Incorrect. Abramo et al. (2016) found that naming a country in titles/metadata penalized visibility and citation impact."
+      }
+    },
+    {
+      "id": 49,
+      "topic": "Reading: APA In-Text Citation Checklist",
+      "question": "Under APA 7th edition rules in the In-Text Citation Checklist, a direct quote of 40 or more words should be formatted as a:",
+      "options": [
+        "Footnoted summary",
+        "Block quotation (without quotation marks)",
+        "Parenthetical italicized phrase",
+        "Bullet list"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! Quotes of 40+ words use indented block format without quotation marks.",
+        "incorrect": "Incorrect. Short quotes (<40 words) use double quotation marks, while quotes of 40+ words use block quotation format."
+      }
+    },
+    {
+      "id": 50,
+      "topic": "Reading: Culturally Competent Research Framework (CCRF)",
+      "question": "In the CCRF Toolkit (Robinson-Barella et al., 2025), how many research stages are covered by its 25 recommendations?",
+      "options": [
+        "2 stages (Design and Analysis)",
+        "5 stages (Focus, Recruitment, Measurement, Analysis, Dissemination)",
+        "10 stages",
+        "Only 1 stage (Dissemination)"
+      ],
+      "correctIndex": 1,
+      "feedback": {
+        "correct": "Correct! The CCRF embeds cultural humility and reciprocity across all 5 stages of the research lifecycle.",
+        "incorrect": "Incorrect. The CCRF covers 5 stages: Formulating focus, Recruitment, Measurement, Analysis & interpretation, and Dissemination."
+      }
+    }
+  ]
+}
