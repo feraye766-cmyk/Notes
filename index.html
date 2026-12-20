@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -107,10 +108,22 @@
       margin-bottom: 1.1rem;
     }
 
+    .course-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.1rem;
+      margin-top: auto;
+    }
+
     .course-link-text {
       font-size: 0.88rem;
       font-weight: 500;
       color: var(--accent);
+      text-decoration: none;
+    }
+
+    .course-link-text:hover {
+      text-decoration: underline;
     }
 
     footer {
@@ -121,6 +134,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="container">
     <header>
@@ -137,36 +151,30 @@
             The Spectrum of Psychopathology — Lecture 9–24 notları ve kavram sözlüğü.
           </p>
         </div>
-        <span class="course-link-text">Notlara Git →</span>
-      </a>
-
-      <a class="course-card" href="./PSY%20301/week-7.html">
-        <div>
-          <span class="course-badge">PSY 301</span>
-          <h2 class="course-title">PSY 301</h2>
-          <p class="course-desc">
-            Research Methods — Week 7–12 notları, okumalar ve kavram sözlüğü.
-          </p>
+        <div class="course-actions">
+          <span class="course-link-text">Notlara Git →</span>
         </div>
-        <span class="course-link-text">Notlara Git →</span>
       </a>
 
-      <a class="course-card" href="./PSY%20301/quiz.html">
+      <div class="course-card">
         <div>
           <span class="course-badge">PSY 301 • QUIZ</span>
-          <h2 class="course-title">PSY 301 Practice Quiz</h2>
+          <h2 class="course-title">PSY 301</h2>
           <p class="course-desc">
-            Weeks 7–12 ve okumaları kapsayan 50 soruluk çoktan seçmeli deneme sınavı.
+            Research Methods — Week 7–12 notları, okumalar, kavram sözlüğü ve 50 soruluk deneme sınavı.
           </p>
         </div>
-        <span class="course-link-text">Quize Başla →</span>
-      </a>
+        <div class="course-actions">
+          <a class="course-link-text" href="./PSY%20301/week-7.html">Notlara Git →</a>
+          <a class="course-link-text" href="./PSY%20301/quiz.html">Quize Başla →</a>
+        </div>
+      </div>
 
       <!--
         Yeni bir ders eklemek için:
-        1. Obsidian Webpage Export çıktısını yeni bir klasör olarak repo köküne ekleyin (ör: "PSY 364/").
-        2. Klasörün içinde index.html yoksa bir tane ekleyin veya doğrudan ilk derse link verin.
-        3. Aşağıdaki şablonu kopyalayıp yorum dışına çıkarın:
+1. Obsidian Webpage Export çıktısını yeni bir klasör olarak repo köküne ekleyin (ör: "PSY 364/").
+2. Klasörün içinde index.html yoksa bir tane ekleyin veya doğrudan ilk derse link verin.
+3. Aşağıdaki şablonu kopyalayıp yorum dışına çıkarın:
 
       <a class="course-card" href="./YENI_DERS_KLASORU/">
         <div>
@@ -174,7 +182,9 @@
           <h2 class="course-title">Ders Adı</h2>
           <p class="course-desc">Kısa açıklama.</p>
         </div>
-        <span class="course-link-text">Notlara Git →</span>
+        <div class="course-actions">
+          <span class="course-link-text">Notlara Git →</span>
+        </div>
       </a>
       -->
     </main>
@@ -184,4 +194,5 @@
     </footer>
   </div>
 </body>
+
 </html>
