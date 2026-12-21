@@ -8,20 +8,24 @@
   <link rel="icon" href="PSY%20363%20Final%20Exam/site-lib/media/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;600;700;900&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600&family=Overpass:wght@400;500;600;700&family=Rubik:wght@300;400;500&display=swap"
     rel="stylesheet" />
   <style>
     :root {
-      --bg: #000000;
-      --surface: #0e0e14;
-      --surface-hover: #171622;
-      --border: #9F88C9;
-      --border-soft: rgba(159, 136, 201, 0.35);
-      --text: #DBDBDB;
-      --text-muted: #9F88C9;
-      --accent: #9F88C9;
+      --bg: #161224;
+      --surface: #1e1930;
+      --surface-hover: #26203d;
+      --border: #332c4f;
+      --border-hover: #9f88c9;
+      --text: #e6e3f0;
+      --text-muted: #9f88c9;
+      --text-body: #b8b1cb;
+      --accent: #b39ddb;
       --accent-soft: rgba(159, 136, 201, 0.14);
-      --teal: #11B7C5;
+      --font-ui: "Overpass", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-text: "Rubik", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "Noto Serif", Georgia, serif;
     }
 
     * {
@@ -31,46 +35,48 @@
     }
 
     body {
-      font-family: "Noto Serif", Georgia, serif;
-      font-weight: 300;
+      font-family: var(--font-text);
+      font-weight: 400;
       background-color: var(--bg);
       color: var(--text);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 3rem 1.25rem;
+      padding: 3.5rem 1.25rem;
       line-height: 1.6;
     }
 
     .container {
       width: 100%;
-      max-width: 860px;
+      max-width: 880px;
     }
 
     header {
-      margin-bottom: 2.5rem;
-      border-bottom: 1px solid var(--border-soft);
-      padding-bottom: 1.5rem;
+      margin-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.4rem;
     }
 
     header h1 {
-      font-size: 2rem;
+      font-family: var(--font-ui);
+      font-size: 1.9rem;
       font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.4rem;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.35rem;
       color: var(--text);
     }
 
     header p {
+      font-family: var(--font-ui);
       color: var(--text-muted);
-      font-size: 1rem;
+      font-size: 0.96rem;
     }
 
     .courses-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.25rem;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.15rem;
     }
 
     .course-card {
@@ -78,7 +84,7 @@
       flex-direction: column;
       justify-content: space-between;
       background: var(--surface);
-      border: 2px solid var(--border-soft);
+      border: 1px solid var(--border);
       border-radius: 12px;
       padding: 1.4rem;
       text-decoration: none;
@@ -89,59 +95,69 @@
     .course-card:hover {
       transform: translateY(-2px);
       background: var(--surface-hover);
-      border-color: var(--border);
+      border-color: var(--border-hover);
     }
 
     .course-badge {
       display: inline-block;
       align-self: flex-start;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--teal);
-      background: rgba(17, 183, 197, 0.12);
-      border: 0.5px solid rgba(17, 183, 197, 0.4);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(159, 136, 201, 0.25);
       padding: 0.2rem 0.6rem;
-      border-radius: 4px;
+      border-radius: 6px;
       margin-bottom: 0.85rem;
     }
 
     .course-title {
-      font-size: 1.2rem;
-      font-weight: 700;
+      font-family: var(--font-ui);
+      font-size: 1.18rem;
+      font-weight: 600;
       margin-bottom: 0.45rem;
       color: var(--text);
     }
 
     .course-desc {
-      font-size: 0.92rem;
-      color: #bdbdbd;
-      margin-bottom: 1.1rem;
+      font-family: var(--font-text);
+      font-size: 0.9rem;
+      font-weight: 300;
+      color: var(--text-body);
+      margin-bottom: 1.25rem;
     }
 
     .course-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 1.1rem;
+      gap: 1rem;
       margin-top: auto;
+      padding-top: 0.85rem;
+      border-top: 1px solid rgba(159, 136, 201, 0.15);
     }
 
     .course-link-text {
+      font-family: var(--font-ui);
       font-size: 0.88rem;
       font-weight: 600;
-      color: var(--accent);
+      color: var(--text-muted);
       text-decoration: none;
+      transition: color 0.15s ease;
     }
 
     .course-link-text:hover {
-      color: var(--teal);
-      text-decoration: underline;
+      color: var(--text);
     }
 
     footer {
       margin-top: 3.5rem;
+      font-family: var(--font-ui);
       color: var(--text-muted);
       font-size: 0.85rem;
       text-align: center;
+      opacity: 0.8;
     }
   </style>
 </head>
@@ -159,3 +175,47 @@
           <span class="course-badge">PSY 363</span>
           <h2 class="course-title">PSY 363 Final Exam</h2>
           <p class="course-desc">
+            The Spectrum of Psychopathology — Lecture 9–24 notları ve kavram sözlüğü.
+          </p>
+        </div>
+        <div class="course-actions">
+          <span class="course-link-text">Notlara Git →</span>
+        </div>
+      </a>
+
+      <div class="course-card">
+        <div>
+          <span class="course-badge">PSY 301 • QUIZ</span>
+          <h2 class="course-title">PSY 301</h2>
+          <p class="course-desc">
+            Research Methods — Week 7–12 notları, okumalar, kavram sözlüğü ve 50 soruluk deneme sınavı.
+          </p>
+        </div>
+        <div class="course-actions">
+          <a class="course-link-text" href="./PSY%20301/week-7.html">Notlara Git →</a>
+          <a class="course-link-text" href="./PSY%20301/quiz.html">Quize Başla →</a>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <div>
+          <span class="course-badge">PSY 271 • QUIZ</span>
+          <h2 class="course-title">PSY 271</h2>
+          <p class="course-desc">
+            Neuroscience — Ders notları ve Weeks 10–12 ağırlıklı 50 soruluk final deneme sınavı.
+          </p>
+        </div>
+        <div class="course-actions">
+          <a class="course-link-text" href="./PSY%20271/index.html">Notlara Git →</a>
+          <a class="course-link-text" href="./PSY%20271/quiz.html">Quize Başla →</a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      Obsidian Notes
+    </footer>
+  </div>
+</body>
+
+</html>
