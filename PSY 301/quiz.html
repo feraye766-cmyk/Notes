@@ -100,12 +100,12 @@
     .theme-btn {
       font-family: var(--font-ui);
       font-size: 0.82rem;
-      font-weight: 600;
+      font-weight: 500;
       color: var(--text);
-      background: var(--surface);
+      background: transparent;
       border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.35rem 0.8rem;
+      border-radius: 6px;
+      padding: 0.32rem 0.72rem;
       cursor: pointer;
       transition: background-color 0.15s ease, border-color 0.15s ease;
     }
@@ -626,7 +626,7 @@
       function apply(theme) {
         document.documentElement.setAttribute("data-theme", theme);
         localStorage.setItem("theme", theme);
-        btn.textContent = theme === "light" ? "🌙 Koyu Tema" : "☀️ Açık Tema";
+        btn.textContent = theme === "light" ? "Koyu Mod" : "Açık Mod";
       }
       apply(document.documentElement.getAttribute("data-theme") || "dark");
       btn.addEventListener("click", function () {

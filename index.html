@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Obsidian Notlar — Ders Arşivi</title>
+  <title>BOUN PSY Obsidian Notes</title>
   <link rel="icon" href="PSY%20363%20Final%20Exam/site-lib/media/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -84,18 +84,15 @@
 
     .theme-btn {
       font-family: var(--font-ui);
-      font-size: 0.85rem;
-      font-weight: 600;
+      font-size: 0.82rem;
+      font-weight: 500;
       color: var(--text);
-      background: var(--surface);
+      background: transparent;
       border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.42rem 0.9rem;
+      border-radius: 6px;
+      padding: 0.35rem 0.75rem;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
     .theme-btn:hover {
@@ -221,7 +218,7 @@
         <h1>Obsidian Notlar</h1>
         <p>Ders notları ve kavram haritaları arşivi</p>
       </div>
-      <button type="button" class="theme-btn" id="theme-btn" aria-label="Koyu / Açık tema değiştir"></button>
+      <button type="button" class="theme-btn" id="theme-btn" aria-label="Dark / Light"></button>
     </header>
 
     <main class="courses-grid">
@@ -268,7 +265,7 @@
     </main>
 
     <footer>
-      Obsidian Notes
+      Obsidian Webpage HTML Export Plugin
     </footer>
   </div>
   <script>
@@ -277,7 +274,7 @@
       function apply(theme) {
         document.documentElement.setAttribute("data-theme", theme);
         localStorage.setItem("theme", theme);
-        btn.textContent = theme === "light" ? "🌙 Koyu Tema" : "☀️ Açık Tema";
+        btn.textContent = theme === "light" ? "Dark Mode" : "Light Mode";
       }
       const current = document.documentElement.getAttribute("data-theme") || "dark";
       apply(current);

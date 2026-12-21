@@ -150,8 +150,79 @@ body .callout{border:1px solid var(--background-modifier-border);border-radius:1
 body .tag{font-family:var(--font-monospace);border:1px solid var(--tag-border-color)}
 body .popover.hover-popover{background-color:var(--background-secondary)!important;border:1px solid var(--background-modifier-border)!important;box-shadow:0 8px 28px var(--background-modifier-box-shadow)!important}
 body .graph-view-container,body .graph-view-placeholder{background-color:var(--background-primary-alt)!important;border:1px solid var(--background-modifier-border);border-radius:10px}
-body .theme-toggle-container{margin-left:auto;padding:0 0.25em}
-body .theme-toggle-container .toggle-background{border:1px solid var(--background-modifier-border)}
-body.theme-light .theme-toggle-container .toggle-background{background-color:#d8cce9}
-body.theme-dark .theme-toggle-container .toggle-background{background-color:#2c2544}
-body .theme-toggle-container .toggle-background::before{background-color:var(--interactive-accent)}
+/* ===== Flat Light/Dark Mode Button ===== */
+body .theme-toggle-container{margin-left:auto;padding:0;gap:0}
+body .theme-toggle-container .toggle-background{
+  width:auto!important;height:auto!important;
+  min-width:5.2em;padding:0.28em 0.72em;
+  border-radius:6px!important;
+  background-color:transparent!important;
+  border:1px solid var(--background-modifier-border)!important;
+  color:var(--text-normal)!important;
+  font-family:var(--font-interface);
+  font-size:0.78rem;font-weight:500;line-height:1.25;
+  text-align:center;
+  display:inline-flex;align-items:center;justify-content:center;
+  transition:background-color 0.15s ease,border-color 0.15s ease;
+}
+body .theme-toggle-container .toggle-background:hover{
+  background-color:var(--background-modifier-hover)!important;
+  border-color:var(--background-modifier-border-hover)!important;
+}
+body .theme-toggle-container .toggle-background::before{display:none!important;content:none!important}
+body .theme-toggle-container .toggle-background::after{
+  position:static!important;
+  width:auto!important;height:auto!important;
+  background:none!important;transform:none!important;
+  content:"Açık Mod"!important;
+  color:var(--text-normal);
+  font-family:var(--font-interface);
+  white-space:nowrap;
+}
+body .theme-toggle-input:checked~.toggle-background::after{
+  content:"Koyu Mod"!important;
+  transform:none!important;background:none!important;
+}
+
+/* ===== AnuPuccin Rainbow Folders & Lecture Items ===== */
+body.theme-dark{
+  --anp-rf-1:#f38ba8;--anp-rf-2:#fab387;--anp-rf-3:#f9e2af;
+  --anp-rf-4:#a6e3a1;--anp-rf-5:#74c7ec;--anp-rf-6:#cba6f7;
+}
+body.theme-light{
+  --anp-rf-1:#c2365c;--anp-rf-2:#b8561e;--anp-rf-3:#8a6500;
+  --anp-rf-4:#267a3e;--anp-rf-5:#16688f;--anp-rf-6:#6b4ca5;
+}
+#file-explorer .tree-item[data-depth="1"],
+#file-explorer .nav-folder[data-depth="2"]{--rf-color:var(--anp-rf-6)}
+#file-explorer .tree-item[data-depth="1"]:nth-of-type(6n+1),
+#file-explorer .nav-folder[data-depth="2"]:nth-of-type(6n+1){--rf-color:var(--anp-rf-1)}
+#file-explorer .tree-item[data-depth="1"]:nth-of-type(6n+2),
+#file-explorer .nav-folder[data-depth="2"]:nth-of-type(6n+2){--rf-color:var(--anp-rf-2)}
+#file-explorer .tree-item[data-depth="1"]:nth-of-type(6n+3),
+#file-explorer .nav-folder[data-depth="2"]:nth-of-type(6n+3){--rf-color:var(--anp-rf-3)}
+#file-explorer .tree-item[data-depth="1"]:nth-of-type(6n+4),
+#file-explorer .nav-folder[data-depth="2"]:nth-of-type(6n+4){--rf-color:var(--anp-rf-4)}
+#file-explorer .tree-item[data-depth="1"]:nth-of-type(6n+5),
+#file-explorer .nav-folder[data-depth="2"]:nth-of-type(6n+5){--rf-color:var(--anp-rf-5)}
+#file-explorer .tree-item[data-depth="1"]:nth-of-type(6n+6),
+#file-explorer .nav-folder[data-depth="2"]:nth-of-type(6n+6){--rf-color:var(--anp-rf-6)}
+#file-explorer .tree-item[data-depth="1"] > .tree-item-self,
+#file-explorer .nav-folder[data-depth="2"] > .nav-folder-title{
+  border-left:3px solid var(--rf-color);
+  border-radius:0 6px 6px 0;
+  margin-bottom:2px;padding-left:8px;
+  color:var(--rf-color);font-weight:500;
+  transition:background-color 0.15s ease;
+}
+#file-explorer .tree-item[data-depth="1"] > .tree-item-self:hover,
+#file-explorer .nav-folder[data-depth="2"] > .nav-folder-title:hover{
+  background-color:color-mix(in srgb,var(--rf-color) 14%,transparent);
+  color:var(--rf-color);
+}
+#file-explorer .tree-item[data-depth="1"] > .tree-item-self.is-active,
+#file-explorer .nav-folder[data-depth="2"] > .nav-folder-title.is-active{
+  background-color:color-mix(in srgb,var(--rf-color) 20%,transparent);
+  color:var(--rf-color);font-weight:600;
+}
+#file-explorer .nav-folder[data-depth="2"] > .nav-folder-title .collapse-icon{color:var(--rf-color)}
