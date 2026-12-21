@@ -1,1 +1,157 @@
-:root body{--line-width:min(40em, calc(100vw - 2em));--line-width-adaptive:min(40em, calc(100vw - 2em));--file-line-width:min(40em, calc(100vw - 2em));--sidebar-width-right:min(20em, 80vw);--sidebar-width-left:min(20em, 80vw)}body{--zoom-factor:1!important;--accent-h:195!important;--accent-s:78%!important;--accent-l:42%!important;--font-interface-override:Overpass!important;--font-text-override:Rubik!important;--font-print-override:Rubik!important;--font-monospace-override:'Noto Serif'!important;--font-text-size:16px!important;--indent-size:4}
+:root body{--line-width:min(44em, calc(100vw - 2em));--line-width-adaptive:min(44em, calc(100vw - 2em));--file-line-width:min(44em, calc(100vw - 2em));--sidebar-width-right:min(20em, 80vw);--sidebar-width-left:min(20em, 80vw)}
+body{--zoom-factor:1!important;--font-interface-override:"Overpass",-apple-system,BlinkMacSystemFont,sans-serif!important;--font-text-override:"Rubik",-apple-system,BlinkMacSystemFont,sans-serif!important;--font-print-override:"Rubik",-apple-system,BlinkMacSystemFont,sans-serif!important;--font-monospace-override:"Noto Serif",Georgia,serif!important;--font-text-size:16px!important;--indent-size:4;--font-interface:var(--font-interface-override);--font-text:var(--font-text-override);--font-monospace:var(--font-monospace-override)}
+
+/* ===== AnuPuccin Dark Theme (matched to root index.html) ===== */
+body.theme-dark{
+  color-scheme:dark;
+  --accent-h:261!important;--accent-s:47%!important;--accent-l:74%!important;
+  --color-accent:#b39ddb;--color-accent-1:#c7b6e8;--color-accent-2:#9f88c9;
+  --color-accent-hsl:261,47%,74%;
+  --background-primary:#161224;
+  --background-primary-alt:#1a162b;
+  --background-secondary:#1e1930;
+  --background-secondary-alt:#130f1f;
+  --background-modifier-hover:#26203d;
+  --background-modifier-active-hover:rgba(159,136,201,0.2);
+  --background-modifier-border:#332c4f;
+  --background-modifier-border-hover:#9f88c9;
+  --background-modifier-border-focus:#b39ddb;
+  --background-modifier-form-field:#1a162b;
+  --background-modifier-cover:rgba(19,15,31,0.82);
+  --background-modifier-box-shadow:rgba(0,0,0,0.45);
+  --text-normal:#e6e3f0;
+  --text-muted:#9f88c9;
+  --text-faint:#8774b0;
+  --text-accent:#b39ddb;
+  --text-accent-hover:#d0c2ee;
+  --text-on-accent:#161224;
+  --text-highlight-bg:rgba(179,157,219,0.26);
+  --text-selection:rgba(159,136,201,0.32);
+  --interactive-normal:#1e1930;
+  --interactive-hover:#26203d;
+  --interactive-accent:#b39ddb;
+  --interactive-accent-hover:#c7b6e8;
+  --interactive-accent-hsl:261,47%,74%;
+  --link-color:#b39ddb;
+  --link-color-hover:#d6c9f2;
+  --link-external-color:#89dceb;
+  --link-external-color-hover:#b4ecf7;
+  --link-unresolved-color:#8774b0;
+  --tag-color:#c7b6e8;
+  --tag-background:rgba(159,136,201,0.16);
+  --tag-background-hover:rgba(159,136,201,0.28);
+  --tag-border-color:rgba(159,136,201,0.3);
+  --code-background:#1a162b;
+  --code-normal:#d8d2ea;
+  --blockquote-border-color:#9f88c9;
+  --blockquote-background-color:rgba(159,136,201,0.08);
+  --table-border-color:#332c4f;
+  --table-header-background:#1e1930;
+  --table-header-color:#e6e3f0;
+  --table-row-alt-background:rgba(159,136,201,0.05);
+  --table-row-background-hover:rgba(159,136,201,0.11);
+  --h1-color:#e6e3f0;--h2-color:#d8ccf2;--h3-color:#c7b6e8;--h4-color:#b8a3e0;--h5-color:#aa93d6;--h6-color:#9f88c9;
+  --bold-color:#f1eef9;--italic-color:#d4cae8;
+  --icon-color:#9f88c9;--icon-color-hover:#e6e3f0;--icon-color-focused:#b39ddb;
+  --nav-item-color:#c4bdd6;--nav-item-color-hover:#e6e3f0;--nav-item-color-active:#e6e3f0;
+  --nav-item-background-hover:#26203d;--nav-item-background-active:rgba(159,136,201,0.22);
+  --graph-line:#463c6b;--graph-node:#b39ddb;--graph-node-focused:#d6c9f2;--graph-node-tag:#89dceb;--graph-node-attachment:#a6e3a1;--graph-text:#c4bdd6;
+  --scrollbar-thumb-bg:#3c335c;--scrollbar-active-thumb-bg:#9f88c9;--scrollbar-bg:transparent;
+  --hr-color:#332c4f;
+}
+
+/* ===== AnuPuccin Light Theme (high-contrast lavender paper) ===== */
+body.theme-light{
+  color-scheme:light;
+  --accent-h:261!important;--accent-s:37%!important;--accent-l:47%!important;
+  --color-accent:#6b4ca5;--color-accent-1:#583c8d;--color-accent-2:#7f61b8;
+  --color-accent-hsl:261,37%,47%;
+  --background-primary:#f5f2fb;
+  --background-primary-alt:#ece7f6;
+  --background-secondary:#ebe5f5;
+  --background-secondary-alt:#e1d9ef;
+  --background-modifier-hover:#dfd6ee;
+  --background-modifier-active-hover:rgba(107,76,165,0.16);
+  --background-modifier-border:#cdc0e2;
+  --background-modifier-border-hover:#6b4ca5;
+  --background-modifier-border-focus:#583c8d;
+  --background-modifier-form-field:#fbf9fe;
+  --background-modifier-cover:rgba(35,27,56,0.45);
+  --background-modifier-box-shadow:rgba(35,27,56,0.14);
+  --text-normal:#231b38;
+  --text-muted:#5c4587;
+  --text-faint:#6f5b96;
+  --text-accent:#5e3f99;
+  --text-accent-hover:#452c78;
+  --text-on-accent:#ffffff;
+  --text-highlight-bg:rgba(138,107,199,0.24);
+  --text-selection:rgba(107,76,165,0.2);
+  --interactive-normal:#ebe5f5;
+  --interactive-hover:#dfd6ee;
+  --interactive-accent:#6b4ca5;
+  --interactive-accent-hover:#583c8d;
+  --interactive-accent-hsl:261,37%,47%;
+  --link-color:#5b3b99;
+  --link-color-hover:#3f2670;
+  --link-external-color:#0f6f8a;
+  --link-external-color-hover:#0a5266;
+  --link-unresolved-color:#7c68a3;
+  --tag-color:#4f3287;
+  --tag-background:rgba(107,76,165,0.12);
+  --tag-background-hover:rgba(107,76,165,0.2);
+  --tag-border-color:rgba(107,76,165,0.28);
+  --code-background:#eae3f6;
+  --code-normal:#2f234a;
+  --blockquote-border-color:#6b4ca5;
+  --blockquote-background-color:rgba(107,76,165,0.07);
+  --table-border-color:#cdc0e2;
+  --table-header-background:#e4dcf2;
+  --table-header-color:#231b38;
+  --table-row-alt-background:rgba(107,76,165,0.05);
+  --table-row-background-hover:rgba(107,76,165,0.1);
+  --h1-color:#1e1633;--h2-color:#3a2766;--h3-color:#4b3380;--h4-color:#593e91;--h5-color:#624899;--h6-color:#5c4587;
+  --bold-color:#181129;--italic-color:#3e305c;
+  --icon-color:#5c4587;--icon-color-hover:#231b38;--icon-color-focused:#5b3b99;
+  --nav-item-color:#382d52;--nav-item-color-hover:#1e1633;--nav-item-color-active:#1e1633;
+  --nav-item-background-hover:#dfd6ee;--nav-item-background-active:rgba(107,76,165,0.18);
+  --graph-line:#c0b2d9;--graph-node:#6b4ca5;--graph-node-focused:#452c78;--graph-node-tag:#0f6f8a;--graph-node-attachment:#1b7a53;--graph-text:#382d52;
+  --scrollbar-thumb-bg:#c3b4dc;--scrollbar-active-thumb-bg:#6b4ca5;--scrollbar-bg:transparent;
+  --hr-color:#cdc0e2;
+}
+
+/* ===== Shared Typography & Surface Refinements ===== */
+:root:has(body.theme-light),html:has(body.theme-light){background-color:#f5f2fb!important}
+:root:has(body.theme-dark),html:has(body.theme-dark){background-color:#161224!important}
+body{background-color:var(--background-primary);color:var(--text-normal);font-family:var(--font-text)}
+body h1,body h2,body h3,body h4,body h5,body h6,body .feature-title,body .sidebar,body .page-title{font-family:var(--font-interface)}
+body.theme-dark .obsidian-document{color:#dcd6ea}
+body.theme-light .obsidian-document{color:#2c2342}
+body .obsidian-document{background-color:var(--background-primary)}
+body .sidebar .leaf-content,body .sidebar-topbar{background-color:var(--background-secondary)}
+body #left-sidebar .leaf-content{border-right:1px solid var(--background-modifier-border)}
+body #right-sidebar .leaf-content{border-left:1px solid var(--background-modifier-border)}
+body .obsidian-document h1,body .obsidian-document .page-title{font-weight:700;letter-spacing:-0.015em}
+body .obsidian-document h2,body .obsidian-document h3{font-weight:600}
+body .obsidian-document a.internal-link{color:var(--link-color);text-decoration-color:rgba(159,136,201,0.45)}
+body.theme-light .obsidian-document a.internal-link{text-decoration-color:rgba(107,76,165,0.4)}
+body .obsidian-document a.internal-link:hover{color:var(--link-color-hover);text-decoration-color:currentColor}
+body .obsidian-document mark,body .obsidian-document mark[data-highlight]{background-color:var(--text-highlight-bg);color:var(--text-normal);border-radius:3px;padding:0.05em 0.2em}
+body .obsidian-document code{font-family:var(--font-monospace);background-color:var(--code-background);color:var(--code-normal);border-radius:4px;padding:0.12em 0.35em;font-size:0.92em}
+body .obsidian-document pre{background-color:var(--code-background);border:1px solid var(--background-modifier-border);border-radius:8px}
+body .obsidian-document pre code{background:transparent;padding:0}
+body .obsidian-document blockquote{border-left:3px solid var(--blockquote-border-color);background-color:var(--blockquote-background-color);border-radius:0 8px 8px 0;padding:0.6em 1em}
+body .obsidian-document table{border-collapse:collapse;border:1px solid var(--table-border-color);border-radius:8px;overflow:hidden}
+body .obsidian-document th{background-color:var(--table-header-background);color:var(--table-header-color);font-family:var(--font-interface);font-weight:600}
+body .obsidian-document tr:nth-child(even) td{background-color:var(--table-row-alt-background)}
+body .obsidian-document td,body .obsidian-document th{border-color:var(--table-border-color)}
+body #search-wrapper input{background-color:var(--background-modifier-form-field);border:1px solid var(--background-modifier-border);color:var(--text-normal);font-family:var(--font-interface)}
+body #search-wrapper input:focus{border-color:var(--background-modifier-border-focus)}
+body .callout{border:1px solid var(--background-modifier-border);border-radius:10px}
+body .tag{font-family:var(--font-monospace);border:1px solid var(--tag-border-color)}
+body .popover.hover-popover{background-color:var(--background-secondary)!important;border:1px solid var(--background-modifier-border)!important;box-shadow:0 8px 28px var(--background-modifier-box-shadow)!important}
+body .graph-view-container,body .graph-view-placeholder{background-color:var(--background-primary-alt)!important;border:1px solid var(--background-modifier-border);border-radius:10px}
+body .theme-toggle-container{margin-left:auto;padding:0 0.25em}
+body .theme-toggle-container .toggle-background{border:1px solid var(--background-modifier-border)}
+body.theme-light .theme-toggle-container .toggle-background{background-color:#d8cce9}
+body.theme-dark .theme-toggle-container .toggle-background{background-color:#2c2544}
+body .theme-toggle-container .toggle-background::before{background-color:var(--interactive-accent)}

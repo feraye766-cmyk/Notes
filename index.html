@@ -13,6 +13,7 @@
     rel="stylesheet" />
   <style>
     :root {
+      color-scheme: dark;
       --bg: #161224;
       --surface: #1e1930;
       --surface-hover: #26203d;
@@ -23,9 +24,27 @@
       --text-body: #b8b1cb;
       --accent: #b39ddb;
       --accent-soft: rgba(159, 136, 201, 0.14);
+      --divider-soft: rgba(159, 136, 201, 0.15);
+      --badge-border: rgba(159, 136, 201, 0.25);
       --font-ui: "Overpass", -apple-system, BlinkMacSystemFont, sans-serif;
       --font-text: "Rubik", -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: "Noto Serif", Georgia, serif;
+    }
+
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg: #f5f2fb;
+      --surface: #ebe5f5;
+      --surface-hover: #dfd6ee;
+      --border: #cdc0e2;
+      --border-hover: #6b4ca5;
+      --text: #231b38;
+      --text-muted: #5c4587;
+      --text-body: #3e3357;
+      --accent: #6b4ca5;
+      --accent-soft: rgba(107, 76, 165, 0.12);
+      --divider-soft: rgba(107, 76, 165, 0.18);
+      --badge-border: rgba(107, 76, 165, 0.28);
     }
 
     * {
@@ -56,6 +75,32 @@
       margin-bottom: 2.25rem;
       border-bottom: 1px solid var(--border);
       padding-bottom: 1.4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .theme-btn {
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.42rem 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-hover);
     }
 
     header h1 {
@@ -107,7 +152,7 @@
       letter-spacing: 0.02em;
       color: var(--accent);
       background: var(--accent-soft);
-      border: 1px solid rgba(159, 136, 201, 0.25);
+      border: 1px solid var(--badge-border);
       padding: 0.2rem 0.6rem;
       border-radius: 6px;
       margin-bottom: 0.85rem;
@@ -135,7 +180,7 @@
       gap: 1rem;
       margin-top: auto;
       padding-top: 0.85rem;
-      border-top: 1px solid rgba(159, 136, 201, 0.15);
+      border-top: 1px solid var(--divider-soft);
     }
 
     .course-link-text {
@@ -160,13 +205,23 @@
       opacity: 0.8;
     }
   </style>
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
 </head>
 
 <body>
   <div class="container">
     <header>
-      <h1>Obsidian Notlar</h1>
-      <p>Ders notları ve kavram haritaları arşivi</p>
+      <div>
+        <h1>Obsidian Notlar</h1>
+        <p>Ders notları ve kavram haritaları arşivi</p>
+      </div>
+      <button type="button" class="theme-btn" id="theme-btn" aria-label="Koyu / Açık tema değiştir"></button>
     </header>
 
     <main class="courses-grid">
@@ -216,6 +271,22 @@
       Obsidian Notes
     </footer>
   </div>
+  <script>
+    (function () {
+      const btn = document.getElementById("theme-btn");
+      function apply(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+        btn.textContent = theme === "light" ? "🌙 Koyu Tema" : "☀️ Açık Tema";
+      }
+      const current = document.documentElement.getAttribute("data-theme") || "dark";
+      apply(current);
+      btn.addEventListener("click", function () {
+        const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+        apply(next);
+      });
+    })();
+  </script>
 </body>
 
 </html>

@@ -5,20 +5,65 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PSY 271 — Final Exam Practice Quiz</title>
+    <link rel="icon" href="site-lib/media/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600&family=Overpass:wght@400;500;600;700&family=Rubik:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <script>
+        (function () {
+            const saved = localStorage.getItem("theme");
+            const theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+            document.documentElement.setAttribute("data-theme", theme);
+        })();
+    </script>
     <style>
         :root {
-            --bg: #18191c;
-            --surface: #222429;
-            --surface-hover: #2a2d34;
-            --border: #343842;
-            --text: #e6e8ec;
-            --text-muted: #9aa0ad;
-            --accent: #7f6df2;
-            --accent-soft: rgba(127, 109, 242, 0.14);
-            --ok: #3ba55d;
-            --ok-soft: rgba(59, 165, 93, 0.15);
-            --err: #ed4245;
-            --err-soft: rgba(237, 66, 69, 0.15);
+            color-scheme: dark;
+            --bg: #161224;
+            --surface: #1e1930;
+            --surface-hover: #26203d;
+            --border: #332c4f;
+            --border-hover: #9f88c9;
+            --text: #e6e3f0;
+            --text-muted: #9f88c9;
+            --text-body: #c4bdd6;
+            --accent: #b39ddb;
+            --accent-soft: rgba(159, 136, 201, 0.14);
+            --text-on-accent: #161224;
+            --badge-muted-bg: rgba(159, 136, 201, 0.12);
+            --ok: #6ee7b7;
+            --ok-soft: rgba(110, 231, 183, 0.14);
+            --ok-text: #a7f3d0;
+            --err: #f38ba8;
+            --err-soft: rgba(243, 139, 168, 0.14);
+            --err-text: #fbcfe0;
+            --font-ui: "Overpass", -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-text: "Rubik", -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-mono: "Noto Serif", Georgia, serif;
+        }
+
+        :root[data-theme="light"] {
+            color-scheme: light;
+            --bg: #f5f2fb;
+            --surface: #ebe5f5;
+            --surface-hover: #dfd6ee;
+            --border: #cdc0e2;
+            --border-hover: #6b4ca5;
+            --text: #231b38;
+            --text-muted: #5c4587;
+            --text-body: #3e3357;
+            --accent: #6b4ca5;
+            --accent-soft: rgba(107, 76, 165, 0.12);
+            --text-on-accent: #ffffff;
+            --badge-muted-bg: rgba(107, 76, 165, 0.1);
+            --ok: #156343;
+            --ok-soft: rgba(21, 99, 67, 0.11);
+            --ok-text: #114f36;
+            --err: #a12746;
+            --err-soft: rgba(161, 39, 70, 0.11);
+            --err-text: #801d36;
         }
 
         * {
@@ -28,7 +73,7 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+            font-family: var(--font-text);
             background-color: var(--bg);
             color: var(--text);
             min-height: 100vh;
@@ -47,6 +92,33 @@
             align-items: center;
             margin-bottom: 1.5rem;
             font-size: 0.9rem;
+            font-family: var(--font-ui);
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .top-nav-right {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .theme-btn {
+            font-family: var(--font-ui);
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 0.35rem 0.8rem;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .theme-btn:hover {
+            background: var(--surface-hover);
+            border-color: var(--border-hover);
         }
 
         .back-link {
@@ -66,6 +138,7 @@
         }
 
         header h1 {
+            font-family: var(--font-ui);
             font-size: 1.65rem;
             font-weight: 700;
             letter-spacing: -0.02em;
@@ -164,6 +237,7 @@
         }
 
         .badge {
+            font-family: var(--font-mono);
             font-size: 0.75rem;
             font-weight: 600;
             padding: 0.18rem 0.6rem;
@@ -173,7 +247,7 @@
         }
 
         .badge-muted {
-            background: rgba(255, 255, 255, 0.06);
+            background: var(--badge-muted-bg);
             color: var(--text-muted);
         }
 
@@ -248,11 +322,11 @@
         }
 
         .opt-btn.correct .opt-exp {
-            color: #b9f0c9;
+            color: var(--ok-text);
         }
 
         .opt-btn.wrong .opt-exp {
-            color: #f8b4b5;
+            color: var(--err-text);
         }
 
         .nav-row {
@@ -265,8 +339,9 @@
         }
 
         .btn {
+            font-family: var(--font-ui);
             background: var(--accent);
-            color: #fff;
+            color: var(--text-on-accent);
             border: none;
             border-radius: 8px;
             padding: 0.65rem 1.25rem;
@@ -321,7 +396,10 @@
     <div class="container">
         <div class="top-nav">
             <a class="back-link" href="../index.html">← Ders Arşivine Dön</a>
-            <span id="counter-label" style="color:var(--text-muted)"></span>
+            <div class="top-nav-right">
+                <span id="counter-label" style="color:var(--text-muted)"></span>
+                <button type="button" class="theme-btn" id="theme-btn" aria-label="Koyu / Açık tema değiştir"></button>
+            </div>
         </div>
 
         <header>
@@ -554,6 +632,21 @@
 
         renderFilters();
         renderQuestion();
+    </script>
+    <script>
+        (function () {
+            const btn = document.getElementById("theme-btn");
+            function apply(theme) {
+                document.documentElement.setAttribute("data-theme", theme);
+                localStorage.setItem("theme", theme);
+                btn.textContent = theme === "light" ? "🌙 Koyu Tema" : "☀️ Açık Tema";
+            }
+            apply(document.documentElement.getAttribute("data-theme") || "dark");
+            btn.addEventListener("click", function () {
+                const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+                apply(next);
+            });
+        })();
     </script>
 </body>
 
